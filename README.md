@@ -19,13 +19,11 @@
 
 ### 👋 About me
 
-🎓 B.Sc. in Computer Science and Engineering, **Shahjalal University of Science and Technology (SUST)** — coursework completed 2026, result pending
-📍 Based in Sylhet, Bangladesh · **available for full-time roles in Dhaka or remote**
-🧠 I bring a competitive programmer's problem solving to the systems underneath the products I ship
+🎓 B.Sc. in Computer Science and Engineering, **Shahjalal University of Science and Technology (SUST)** — coursework completed 2026, result pending<br>
+📍 Based in Sylhet, Bangladesh · **available for full-time roles in Dhaka or remote**<br>
+🧠 I bring a competitive programmer's problem solving to the systems underneath the products I ship<br>
 🏟️ Organizing Head of a national contest that hosted 138 university teams
 
-> [!IMPORTANT]
-> **The short version:** ICPC Asia West finalist, Codeforces Expert, and the builder of a live Bengali ebook library with AI search and a six-role employee management system. The fastest way to judge my work is to open the library, then read the EcoNest schema.
 
 ---
 
@@ -36,6 +34,7 @@
 | 📚 **[Bengali Digital Library & AI Ebook Reader](https://koilas.netlify.app/)**<br/>[Code ↗](https://github.com/DiptoAc/Ebook-Reader-App) | A **live** ebook library for the works of Pranab Acharyya — multiple reading layouts, full-text search, saved progress, quotation cards, three themes, and a reading assistant using **semantic retrieval with a keyword fallback and source links**. Same codebase packaged for Android. | `Next.js` `React` `Gemini API` `RAG` `Capacitor` |
 | 🌱 **[EcoNest — Employee Management System](https://github.com/DiptoAc/EcoNest-mobile-App)** | Cross-platform office management for mobile, tablet, and desktop, with **role-based access across six user roles**. I designed the schema for employee records, scheduling, and financial tracking, with real-time sync. | `React Native` `Expo` `Supabase` `PostgreSQL` |
 | 🩺 **[Care Guide](https://care-guide-frontend.vercel.app)**<br/>[Frontend ↗](https://github.com/DiptoAc/care-guide-frontend) · [Backend ↗](https://github.com/DiptoAc/care-guide-backend) | Full-stack care-notes app with a separate frontend and REST API, **JWT authentication**, deployed on Vercel and Render. | `JavaScript` `Node.js` `Express` `MongoDB` |
+| 🔎 **[BanglaTrace — Bengali AI Text Detector](https://diptoac.github.io/banglatrace-detector/)**<br/>[Code ↗](https://github.com/DiptoAc/banglatrace-detector) | A **live** detector that estimates whether Bengali text was human-written or AI-generated, using a trained lexical n-gram model with 7,000 features. It runs **entirely in the browser**, so pasted text never leaves your machine, and it says "Uncertain" when the evidence is weak. | `JavaScript` `N-gram Model` `GitHub Pages` |
 | 📱 **AttManager — Native Android Attendance** | Offline-first app for educators to log attendance, track percentages as records change, and **export Excel reports**, built with Clean Architecture. | `Kotlin` `SQLite` `Material Design` |
 | 🚦 **Traffic Violation Detection System** | Embedded prototype that detects traffic events with ultrasonic sensing, captures an image, controls the signal workflow, and **notifies an operator through Telegram**. | `ESP32-CAM` `Arduino` `C++` |
 
@@ -51,6 +50,8 @@
 ---
 
 ### 🛠️ Stack, honestly
+
+<div align="center">
 
 **✅ Comfortable — interview me on these**
 
@@ -73,6 +74,8 @@
 </p>
 
 Cloud deployment beyond Vercel and Netlify, along with testing and CI/CD. These are the edges of my current experience, and they're where my learning time is going.
+
+</div>
 
 ---
 
