@@ -90,9 +90,9 @@ Cloud deployment beyond Vercel and Netlify, along with testing and CI/CD. These 
 
 <div align="center">
 
-<a href="mailto:sudipto64.sust@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://wa.me/8801911725331"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-<a href="https://www.linkedin.com/in/sudipto-acharjee-036179315/"><img src="https://img.shields.io/badge/LinkedIn-Sudipto_Acharjee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/sudipto-acharjee-036179315/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:sudipto64.sust@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email" /></a>&nbsp;
+<a href="https://wa.me/8801911725331"><img src="https://skillicons.dev/icons?i=whatsapp" height="48" alt="WhatsApp" /></a>
 
 
 </div>
