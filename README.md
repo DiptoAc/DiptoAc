@@ -92,7 +92,7 @@ Cloud deployment beyond Vercel and Netlify, along with testing and CI/CD. These 
 
 <a href="https://www.linkedin.com/in/sudipto-acharjee-036179315/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a>&nbsp;
 <a href="mailto:sudipto64.sust@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email" /></a>&nbsp;
-<a href="https://wa.me/8801911725331"><img src="https://skillicons.dev/icons?i=whatsapp" height="48" alt="WhatsApp" /></a>
+<a href="https://wa.me/8801911725331"><img src="https://api.iconify.design/logos/whatsapp-icon.svg" height="48" alt="WhatsApp" /></a>
 
 
 </div>
