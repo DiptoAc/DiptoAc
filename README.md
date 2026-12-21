@@ -10,7 +10,7 @@
 
 <a href="https://sudipto-sust.vercel.app/"><img src="https://img.shields.io/badge/🌐_View_My_Portfolio-2C9C8F?style=for-the-badge" alt="Portfolio" /></a>
 <a href="./Sudipto_Acharjee_CV.pdf"><img src="https://img.shields.io/badge/📄_Download_CV-0F2027?style=for-the-badge" alt="CV" /></a>
-<a href="https://www.linkedin.com/in/sudipto-acharjee-5a39a429b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/sudipto-acharjee-036179315/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://codeforces.com/profile/Stupido"><img src="https://img.shields.io/badge/Codeforces-Expert_1640-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 
 </div>
@@ -31,7 +31,7 @@
 
 | Project | What it is | Stack |
 |:---|:---|:---|
-| 📚 **[Bengali Digital Library & AI Ebook Reader](https://koilas.netlify.app/)**<br/>[Code ↗](https://github.com/DiptoAc/Ebook-Reader-App) | A **live** ebook library for the works of Poet Pranab Acharjee — multiple reading layouts, full-text search, saved progress, quotation cards, three themes, and a reading assistant using **semantic retrieval with a keyword fallback and source links**. Same codebase packaged for Android. | `Next.js` `React` `Gemini API` `RAG` `Capacitor` |
+| 📚 **[Bengali Digital Library & AI Ebook Reader](https://koilas.netlify.app/)**<br/>[Code ↗](https://github.com/DiptoAc/Ebook-Reader-App) | A **live** ebook library for the works of Pranab Acharyya — multiple reading layouts, full-text search, saved progress, quotation cards, three themes, and a reading assistant using **semantic retrieval with a keyword fallback and source links**. Same codebase packaged for Android. | `Next.js` `React` `Gemini API` `RAG` `Capacitor` |
 | 🌱 **[EcoNest — Employee Management System](https://github.com/DiptoAc/EcoNest-mobile-App)** | Cross-platform office management for mobile, tablet, and desktop, with **role-based access across six user roles**. I designed the schema for employee records, scheduling, and financial tracking, with real-time sync. | `React Native` `Expo` `Supabase` `PostgreSQL` |
 | 🩺 **[Care Guide](https://care-guide-frontend.vercel.app)**<br/>[Frontend ↗](https://github.com/DiptoAc/care-guide-frontend) · [Backend ↗](https://github.com/DiptoAc/care-guide-backend) | Full-stack care-notes app with a separate frontend and REST API, **JWT authentication**, deployed on Vercel and Render. | `JavaScript` `Node.js` `Express` `MongoDB` |
 | 🔎 **[BanglaTrace — Bengali AI Text Detector](https://diptoac.github.io/banglatrace-detector/)**<br/>[Code ↗](https://github.com/DiptoAc/banglatrace-detector) | A **live** detector that estimates whether Bengali text was human-written or AI-generated, using a trained lexical n-gram model with 7,000 features. It runs **entirely in the browser**, so pasted text never leaves your machine, and it says "Uncertain" when the evidence is weak. | `JavaScript` `N-gram Model` `GitHub Pages` |
@@ -83,6 +83,19 @@ Cloud deployment beyond Vercel and Netlify, along with testing and CI/CD. These 
 
 - **ITEE Fundamental Information Technology Engineer (FE)** — ITPEC / IPA, Japan
 - **AWS Certified Developer – Associate** — Amazon Web Services
+
+---
+
+### 🤝 Connect with Sudipto
+
+<div align="center">
+
+<a href="mailto:sudipto64.sust@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://wa.me/8801911725331"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<a href="https://www.linkedin.com/in/sudipto-acharjee-036179315/"><img src="https://img.shields.io/badge/LinkedIn-Sudipto_Acharjee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+
+</div>
 
 <div align="center">
 
